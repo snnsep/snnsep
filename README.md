@@ -11,14 +11,13 @@ class snnsep(Pentester):
     alias    = "snnsep"
     role     = "Pentester / Red Team Operator"
     location = "Vietnam"
-    focus    = ["Web App Pentest", "SQL Injection", "Privilege Escalation", "AD Attacks"]
+    focus    = ["Web Pentest", "Red Team", "Security Research"]
     weapons  = ["Burp Suite", "Nmap", "sqlmap", "Metasploit", "Python"]
     motto    = "No fabricated output. Evidence or it didn't happen."
 ```
 
 ```text
-[+] hunting   : injection / RCE attack surface
-[+] learning  : Active Directory attacks, exploit development
+[+] hunting   : web app vulnerabilities
 [+] fun fact  : I read error messages more carefully than my own messages
 ```
 
@@ -56,8 +55,8 @@ drwxr-xr-x  web       web_b3              Django app: auth + topic-based chatbot
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=snnsep&show_icons=true&hide_border=true&bg_color=0A0E14&title_color=00FF41&icon_color=3FB950&text_color=C9D1D9" alt="stats"/>
-<img height="160" src="https://streak-stats.demolab.com?user=snnsep&hide_border=true&background=0A0E14&ring=3FB950&fire=FFB000&currStreakLabel=00FF41&sideLabels=C9D1D9&dates=C9D1D9" alt="streak"/>
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=snnsep&show_icons=true&hide_border=true&bg_color=0B1220&title_color=4C8DFF&icon_color=3B6FD4&text_color=C9D1D9" alt="stats"/>
+<img height="160" src="https://streak-stats.demolab.com?user=snnsep&hide_border=true&background=0B1220&ring=3B6FD4&fire=8FB3FF&currStreakLabel=4C8DFF&sideLabels=C9D1D9&dates=C9D1D9" alt="streak"/>
 
 </div>
 
@@ -69,12 +68,12 @@ drwxr-xr-x  web       web_b3              Django app: auth + topic-based chatbot
 $ curl -s https://github.com/snnsep   # the only channel for now
 ```
 
-[![GitHub](https://img.shields.io/badge/@snnsep-0A0E14?style=for-the-badge&logo=github&logoColor=00FF41&labelColor=0A0E14&color=3FB950)](https://github.com/snnsep)
+[![GitHub](https://img.shields.io/badge/@snnsep-0B1220?style=for-the-badge&logo=github&logoColor=4C8DFF&labelColor=0B1220&color=3B6FD4)](https://github.com/snnsep)
 
 <div align="center">
 
-*"With great payloads comes great responsibility."*
+*"Hack to learn, not learn to hack."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,100:FFB000&height=100&section=footer" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4C8DFF,100:0B1B3D&height=100&section=footer" width="100%" alt="footer"/>
 
 </div>

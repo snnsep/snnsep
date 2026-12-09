@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
   <style>
     text { font-family: 'Courier New', Consolas, monospace; font-size: 17px; }
-    .p { fill: #FFB000; }
+    .p { fill: #8FB3FF; }
     .t { fill: #C9D1D9; }
-    .g { fill: #00FF41; }
-    .r { fill: #FF4D4D; }
+    .g { fill: #4C8DFF; }
+    .r { fill: #5B7DB1; }
     .d { fill: #6E7681; }
-    .big { font-size: 34px; font-weight: bold; fill: #00FF41; }
+    .big { font-size: 34px; font-weight: bold; fill: #4C8DFF; }
     .c1 rect, .c2 rect, .c3 rect, .c4 rect { width: 0; height: 30px; }
     .c1 rect { animation: type 1.2s steps(20, end) 0.3s forwards; }
     .c2 rect { animation: type 1.6s steps(32, end) 1.9s forwards; }
     .c3 rect { animation: type 1.2s steps(24, end) 3.8s forwards; }
     .c4 rect { animation: type 2.2s steps(46, end) 5.2s forwards; }
     @keyframes type { to { width: 860px; } }
-    .cur { animation: blink 1s steps(1) infinite; fill: #00FF41; }
+    .cur { animation: blink 1s steps(1) infinite; fill: #4C8DFF; }
     @keyframes blink { 50% { opacity: 0; } }
   </style>
   <defs>
@@ -22,9 +22,9 @@
     <clipPath id="k3" class="c3"><rect x="30" y="140" /></clipPath>
     <clipPath id="k4" class="c4"><rect x="30" y="176" /></clipPath>
   </defs>
-  <rect width="900" height="260" rx="10" fill="#0A0E14" stroke="#12301A" stroke-width="2"/>
-  <rect width="900" height="36" rx="10" fill="#11161D"/>
-  <circle cx="22" cy="18" r="6" fill="#FF4D4D"/><circle cx="42" cy="18" r="6" fill="#FFB000"/><circle cx="62" cy="18" r="6" fill="#3FB950"/>
+  <rect width="900" height="260" rx="10" fill="#0B1220" stroke="#14305F" stroke-width="2"/>
+  <rect width="900" height="36" rx="10" fill="#0F1A33"/>
+  <circle cx="22" cy="18" r="6" fill="#5B7DB1"/><circle cx="42" cy="18" r="6" fill="#8FB3FF"/><circle cx="62" cy="18" r="6" fill="#3B6FD4"/>
   <text x="450" y="23" text-anchor="middle" class="d" style="font-size:13px">snnsep@kali: ~</text>
 
   <g clip-path="url(#k1)"><text x="30" y="84"><tspan class="g">snnsep@kali</tspan><tspan class="t">:</tspan><tspan class="p">~</tspan><tspan class="t">$ whoami</tspan></text></g>
