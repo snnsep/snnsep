@@ -55,8 +55,7 @@ drwxr-xr-x  web       web_b3              Django app: auth + topic-based chatbot
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=snnsep&show_icons=true&hide_border=true&bg_color=0B1220&title_color=4C8DFF&icon_color=3B6FD4&text_color=C9D1D9" alt="stats"/>
-<img height="160" src="https://streak-stats.demolab.com?user=snnsep&hide_border=true&background=0B1220&ring=3B6FD4&fire=8FB3FF&currStreakLabel=4C8DFF&sideLabels=C9D1D9&dates=C9D1D9" alt="streak"/>
+<img src="https://streak-stats.demolab.com?user=snnsep&hide_border=true&background=0B1220&ring=4C8DFF&fire=8FB3FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=8FB3FF&sideLabels=C9D1D9&dates=8FB3FF" width="80%" alt="streak"/>
 
 </div>
 
