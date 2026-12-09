@@ -12,7 +12,7 @@ class snnsep(Pentester):
     role     = "Pentester / Red Team Operator"
     location = "Vietnam"
     focus    = ["Web Pentest", "Red Team", "Security Research"]
-    weapons  = ["Burp Suite", "Nmap", "sqlmap", "Metasploit", "Python"]
+    weapons  = ["Burp Suite", "Nmap", "sqlmap"]
     motto    = "No fabricated output. Evidence or it didn't happen."
 ```
 
@@ -27,12 +27,12 @@ class snnsep(Pentester):
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,django,linux,bash,docker,git,github,vscode,mysql,sqlite&theme=dark" alt="skills"/>
+<img src="https://skillicons.dev/icons?i=linux,docker,git&theme=dark" alt="skills"/>
 
 </div>
 
 ```text
-daily drivers : Burp Suite · Nmap · sqlmap · Metasploit · Wireshark · Kali Linux
+daily drivers : Burp Suite · Nmap · sqlmap · Kali Linux · Docker · Git
 ```
 
 ---
