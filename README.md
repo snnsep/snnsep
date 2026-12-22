@@ -55,7 +55,7 @@ drwxr-xr-x  web       web_b3              Django app: auth + topic-based chatbot
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=snnsep&hide_border=true&background=0B1220&ring=4C8DFF&fire=8FB3FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=8FB3FF&sideLabels=C9D1D9&dates=8FB3FF&date_format=n/j/y&font=JetBrains+Mono" width="80%" alt="streak"/>
+<img src="https://raw.githubusercontent.com/snnsep/snnsep/main/streak.svg" width="80%" alt="streak"/>
 
 </div>
 
