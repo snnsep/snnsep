@@ -54,9 +54,15 @@ drwxr-xr-x  web       web_b3              Django app: auth + topic-based chatbot
 ## `[ advisories ]`
 
 <!-- ADV:START -->
-| Advisory | Project | Severity | Vulnerability |
-|---|---|---|---|
-| [GHSA-6xxm-9rmc-23q8](https://github.com/freescout-help-desk/freescout/security/advisories/GHSA-6xxm-9rmc-23q8) | FreeScout `< 1.8.255` | High (7.4) | Disabled SMTP TLS certificate validation → account takeover (CWE-295) |
+<div align="center">
+
+![published](https://img.shields.io/badge/published%20advisories%3A%201-4C8DFF?style=flat-square)
+
+| Severity | Project | Vulnerability | Published |
+|:---:|:---|:---|:---:|
+| ![HIGH 7.4](https://img.shields.io/badge/HIGH%207.4-D93F0B?style=flat-square) | **[freescout](https://github.com/freescout-help-desk/freescout/security/advisories/GHSA-6xxm-9rmc-23q8)**<br/><sub>GHSA-6xxm-9rmc-23q8</sub> | Improper Certificate Validation `CWE-295` | 2026-12-12 |
+
+</div>
 <!-- ADV:END -->
 
 ---
