@@ -1,0 +1,26 @@
+name: Advisory table
+
+on:
+  schedule:
+    - cron: "23 1 * * *" # mỗi ngày một lần
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/scripts/advisories.py, .github/workflows/advisories.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/scripts/advisories.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Commit nếu bảng thay đổi
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --quiet || { git commit -am "Update advisory table" && git push; }
