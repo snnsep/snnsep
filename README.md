@@ -7,47 +7,14 @@
 ## `[ whoami ]`
 
 ```python
-class snnsep(Pentester):
+class snnsep(SecurityResearcher):
     alias    = "snnsep"
-    role     = "Pentester / Red Team Operator"
+    role     = "Security Researcher / Pentester"
     location = "Vietnam"
-    focus    = ["Web Pentest", "Red Team", "Security Research"]
-    weapons  = ["Burp Suite", "Nmap", "sqlmap"]
+    focus    = ["Vulnerability Research", "Web Pentest", "Red Team"]
+    workflow = ["read the source", "prove the impact", "report responsibly"]
     motto    = "No fabricated output. Evidence or it didn't happen."
 ```
-
-```text
-[+] hunting   : web app vulnerabilities
-[+] fun fact  : I read error messages more carefully than my own messages
-```
-
----
-
-## `[ arsenal ]`
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=linux,docker,git&theme=dark" alt="skills"/>
-
-</div>
-
-```text
-daily drivers : Burp Suite · Nmap · sqlmap · Kali Linux · Docker · Git
-```
-
----
-
-## `[ ls -la ~/projects ]`
-
-```text
-drwxr-xr-x  exploit   EXPLOIT-python      blind SQL injection with conditional errors
-drwxr-xr-x  web       HETHONGKS-DULICH    hotel / travel booking system (T-SQL)
-drwxr-xr-x  web       web_b3              Django app: auth + topic-based chatbot
-```
-
-- [EXPLOIT-python](https://github.com/snnsep/EXPLOIT-python)
-- [HETHONGKS-DULICH](https://github.com/snnsep/HETHONGKS-DULICH)
-- [web_b3](https://github.com/snnsep/web_b3)
 
 ---
 
@@ -65,12 +32,30 @@ drwxr-xr-x  web       web_b3              Django app: auth + topic-based chatbot
 </div>
 <!-- ADV:END -->
 
+<sub>Only published advisories are listed. Unfixed issues stay private until the vendor discloses them.</sub>
+
+---
+
+## `[ arsenal ]`
+
+```text
+web      : Burp Suite · sqlmap
+recon    : Nmap
+platform : Kali Linux
+```
+
+---
+
+## `[ exploits ]`
+
+- [EXPLOIT-python](https://github.com/snnsep/EXPLOIT-python): blind SQL injection with conditional errors
+
 ---
 
 ## `[ contact ]`
 
 ```bash
-$ curl -s https://github.com/snnsep   # the only channel for now
+$ echo "found something? open an issue or reach me on GitHub"
 ```
 
 [![GitHub](https://img.shields.io/badge/@snnsep-0B1220?style=for-the-badge&logo=github&logoColor=4C8DFF&labelColor=0B1220&color=3B6FD4)](https://github.com/snnsep)
